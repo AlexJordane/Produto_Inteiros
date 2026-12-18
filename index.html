@@ -224,11 +224,23 @@
       margin-bottom: 16px;
     }
 
+    .section-desc {
+      margin: 0 0 18px 0;
+      font-size: 0.95rem;
+      color: #4a5568;
+    }
+
+    .single-action {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+
     .cards-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 20px;
-      margin-bottom: 28px;
+      margin-bottom: 18px;
     }
 
     @media (max-width: 680px) {
@@ -289,7 +301,7 @@
     }
 
     .tool-card ul {
-      margin: 0 0 20px 0;
+      margin: 0;
       padding-left: 18px;
       color: #4a5568;
       font-size: 0.9rem;
@@ -427,34 +439,35 @@
       </p>
     </div>
 
-    <h2>Etapas da Apresentação Interativa</h2>
+    <h2>Roteiro da Apresentação Interativa</h2>
+    <p class="section-desc">
+      A apresentação única (<code>apresentacao.html</code>) percorre <strong>7 slides contínuos</strong>, organizados em
+      duas etapas complementares:
+    </p>
 
     <div class="cards-grid">
-      <!-- Card 1: Naturais -->
+      <!-- Etapa 1: Naturais -->
       <div class="tool-card">
         <div>
-          <span class="badge badge-azul">Slides 1 e 2 &bull; Números Naturais</span>
-          <h3>1. Multiplicação na Reta Numérica ($2 \cdot 3$)</h3>
+          <span class="badge badge-azul">Etapa 1 &bull; Slides 1 e 2</span>
+          <h3>Multiplicação de Números Naturais ($2 \cdot 3$)</h3>
           <p>
             Construção visual do produto de números positivos como concatenação de vetores orientados a partir da origem
             sobre a reta numérica.
           </p>
           <ul>
-            <li>Apresentação inicial com guia interativo de teclas de navegação.</li>
+            <li>Abertura com guia interativo de teclas de navegação.</li>
             <li>Representação do primeiro vetor de comprimento $3$ no semieixo positivo ($1 \cdot 3 = 3$).</li>
             <li>Deslocamento e encaixe de um segundo vetor idêntico, alcançando o ponto $6$ ($2 \cdot 3 = 6$).</li>
           </ul>
         </div>
-        <a href="apresentacao.html" class="btn btn-primary" style="justify-content: center;" target="_blank">
-          Iniciar Apresentação
-        </a>
       </div>
 
-      <!-- Card 2: Inteiros Negativos -->
+      <!-- Etapa 2: Inteiros Negativos -->
       <div class="tool-card">
         <div>
-          <span class="badge badge-verde">Slides 3 a 7 &bull; Regra dos Sinais</span>
-          <h3>2. Rotações e Números Negativos</h3>
+          <span class="badge badge-verde">Etapa 2 &bull; Slides 3 a 7</span>
+          <h3>Rotações e Regra dos Sinais</h3>
           <p>
             Extensão geométrica para fatores negativos, interpretando cada sinal negativo como um giro de $180^\circ$ em
             torno da origem $0$.
@@ -462,13 +475,16 @@
           <ul>
             <li><strong>Primeiro giro:</strong> rotação do bloco de vetores de $2 \cdot 3$ em torno da origem, levando ao semieixo negativo em $(-2) \cdot 3 = -6$.</li>
             <li><strong>Segundo giro:</strong> nova rotação de $180^\circ$ sobre o resultado de $(-2) \cdot 3$, retornando ao semieixo positivo em $(-2) \cdot (-3) = 6$.</li>
-            <li><strong>Encerramento:</strong> tela final com reinício direto pela navegação de slides.</li>
+            <li><strong>Encerramento:</strong> tela final com opção de reiniciar a sequência.</li>
           </ul>
         </div>
-        <a href="apresentacao.html" class="btn btn-teal" style="justify-content: center;" target="_blank">
-          Abrir Slides (Manim Slides)
-        </a>
       </div>
+    </div>
+
+    <div class="single-action">
+      <a href="apresentacao.html" class="btn btn-primary" target="_blank">
+        🎬 Abrir Apresentação Completa (7 Slides)
+      </a>
     </div>
 
     <h2>Como Navegar na Apresentação</h2>
